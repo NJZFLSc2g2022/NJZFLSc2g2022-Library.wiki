@@ -1,0 +1,1 @@
+Copyright©2023-now Tangel Scratch-Studio. All Rights Reserved.
