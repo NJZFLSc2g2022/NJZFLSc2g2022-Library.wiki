@@ -1,1 +1,1 @@
-_Copyright_ ©2023-now _NJZFLS Class2 of 2022_ . All Rights Reserved.
+Copyright©2023-now _NJZFLS Class2 of 2022_ .All Rights Reserved.
