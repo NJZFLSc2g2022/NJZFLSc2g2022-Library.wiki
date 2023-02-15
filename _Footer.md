@@ -1,1 +1,1 @@
-Copyright©2023-now Tangel Scratch-Studio. All Rights Reserved.
+_Copyright_ ©2023-now _NJZFLS Class2 of 2022_ . All Rights Reserved.
