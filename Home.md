@@ -13,5 +13,5 @@
   <img src="https://img.shields.io/badge/license-CC--BY--SA--4.0-brightgreen" alt="">
 </p>
 
-# 欢迎访问 梗百科 页面
+# 梗百科
 欢迎访问 _南京郑和外国语学校2022届2班_ 梗百科
