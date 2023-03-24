@@ -1,3 +1,5 @@
+> 注意：本项目已经停止维护，而发展为两个新项目。新版 网页版请前往[南京郑和外国语学校2022届2班-梗百科](http://wiki.nzcae.eu.org/)，GitHub仓库请前往[NJZFLSc2g2022/NJZFLSc2g2022-Wiki](https://github.com/NJZFLSc2g2022/NJZFLSc2g2022-Wiki)
+
 <p align="center">
 <a href="https://github.com/NJZFLSc2g2022/NJZFLSc2g2022-Emoji-library">
   <img width="150" src="https://github.com/NJZFLSc2g2022/NJZFLSc2g2022-Emoji-library/blob/main/NZFLS%202022%E5%B1%8A2%E7%8F%AD.png" alt="NZFLS 2022届2班" width="300">
@@ -16,7 +18,3 @@
 # 梗百科
 
 欢迎访问 _南京郑和外国语学校2022届2班_ 梗百科
-
-## 停止维护
-
-> 注意：本项目已经停止维护，而发展为两个新项目。新版 网页版请前往[南京郑和外国语学校2022届2班-梗百科](http://wiki.nzcae.eu.org/)，GitHub仓库请前往[NJZFLSc2g2022/NJZFLSc2g2022-Wiki](https://github.com/NJZFLSc2g2022/NJZFLSc2g2022-Wiki)
